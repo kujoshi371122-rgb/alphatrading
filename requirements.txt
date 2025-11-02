@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+plotly
+scikit-learn
+yfinance
+requests
+pytz
+python-dateutil
+tenacity
+urllib3
+pyarrow
